@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/26" fx:controller="controllers.FormMisionController">
+   <children>
+      <Label layoutX="11.0" layoutY="17.0" text="Id de la mision: " />
+      <Label layoutX="14.0" layoutY="49.0" text="Nombre: " />
+      <Label layoutX="14.0" layoutY="95.0" text="Destino:  " />
+      <Label layoutX="3.0" layoutY="127.0" text="Presupuesto: " />
+      <Label layoutX="12.0" layoutY="165.0" text="Duracion: " />
+      <Label layoutX="15.0" layoutY="219.0" text="Agencia: " />
+      <Label layoutX="11.0" layoutY="274.0" text="Tipo de mision: " />
+      <Label layoutX="15.0" layoutY="322.0" text="Astronautas: " />
+      <Label layoutX="11.0" layoutY="351.0" prefHeight="34.0" prefWidth="84.0" text="Dispositivo: " />
+      <TextField fx:id="txtId" layoutX="111.0" layoutY="13.0" />
+      <TextField fx:id="txtNombre" layoutX="111.0" layoutY="45.0" />
+      <TextField fx:id="txtDestino" layoutX="111.0" layoutY="91.0" />
+      <TextField fx:id="txtPresupuesto" layoutX="111.0" layoutY="123.0" />
+      <TextField fx:id="txtDuracion" layoutX="117.0" layoutY="161.0" />
+      <TextField fx:id="txtAstronautas" layoutX="111.0" layoutY="318.0" />
+      <ComboBox fx:id="cmbAgencia" layoutX="116.0" layoutY="215.0" prefWidth="150.0" />
+      <ComboBox fx:id="cmbTipo" layoutX="116.0" layoutY="270.0" onAction="#cambiarTipo" prefWidth="150.0" />
+      <ComboBox fx:id="cmbDispositivo" layoutX="110.0" layoutY="355.0" prefWidth="150.0" />
+      <Button fx:id="btnAceptar" layoutX="402.0" layoutY="78.0" mnemonicParsing="false" onAction="#aceptar" prefHeight="75.0" prefWidth="150.0" text="Aceptar" />
+      <Button fx:id="btnCancelar" layoutX="402.0" layoutY="232.0" mnemonicParsing="false" onAction="#cancelar" prefHeight="75.0" prefWidth="150.0" text="Cancelar" />
+   </children>
+</AnchorPane>
